@@ -21,5 +21,7 @@ public class Menu {
         System.out.println("3. Träningspass");
    }
 
+      static void showEndingProgram(){
+        System.out.println("Avslutar programmet...");    
 }
 
