@@ -29,7 +29,7 @@ public class Main {
                         break;
 
                     case 4:
-                        System.out.println("Avslutar programmet...");
+                        Menu.showEndingProgram();
                         scanner.close();
                         return;
 
